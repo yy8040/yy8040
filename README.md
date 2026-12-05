@@ -2,7 +2,11 @@
 
 **Independent Researcher**
 
-My research interests include 3D bioprinting, biofabrication, and tissue engineering. I previously studied in the Department of Mechanical Engineering at Tsinghua University and contributed to research on engineered liver and cardiac tissues.
+**Current organization:** [Renforce-Dynamics](https://github.com/Renforce-Dynamics)
+
+**Current research interests:** Reinforcement learning for robot motion control; robotics.
+
+I previously studied in the Department of Mechanical Engineering at Tsinghua University, where my research involved 3D bioprinting, biofabrication, and tissue engineering, including engineered liver and cardiac tissues.
 
 ## Contact
 
@@ -10,7 +14,7 @@ My research interests include 3D bioprinting, biofabrication, and tissue enginee
 - **Alumni email:** [yangyi.2022@tsinghua.org.cn](mailto:yangyi.2022@tsinghua.org.cn)
 - **Former institutional profile:** [The BRE Lab, Tsinghua University](http://brelabs.com/cn/h-col-182.html)
 
-The BRE Lab page records my time as a master's student. The student email listed there, `yangyi22@mails.tsinghua.edu.cn`, is no longer accessible; please use my current email above. I am currently an independent researcher with no institutional affiliation.
+The BRE Lab page records my time as a master's student. The student email listed there, `yangyi22@mails.tsinghua.edu.cn`, is no longer accessible; please use my current email above.
 
 ## Education
 
